@@ -9,18 +9,79 @@
   name="description"
   content="Francesco Bonadiman works where technology, sales and people meet, helping products, businesses and communities scale.">
   <meta name="author" content="Francesco Bonadiman">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#fff7f7">
 
   <meta property="og:title" content="Francesco Bonadiman">
   <meta property="og:description"
   content="I help good things scale - from enterprise technology products to communities people want to be part of."
->
+  >
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://francescobonadiman.com/">
-  <meta property="og:image" content="https://francescobonadiman.com/img/social-preview.jpg">
+  <meta property="og:site_name" content="Francesco Bonadiman">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://francescobonadiman.com/img/Social.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Francesco Bonadiman - business, product and community">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Francesco Bonadiman">
+  <meta name="twitter:description" content="I help good things scale - from enterprise technology products to communities people want to be part of.">
+  <meta name="twitter:image" content="https://francescobonadiman.com/img/Social.jpg">
+  <meta name="twitter:image:alt" content="Francesco Bonadiman - business, product and community">
 
   <link rel="canonical" href="https://francescobonadiman.com/">
-  <link rel="icon" href="favicon.ico">
+  <link rel="icon" href="/favicon.ico" sizes="64x64">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "@id": "https://francescobonadiman.com/#profile",
+      "url": "https://francescobonadiman.com/",
+      "name": "Francesco Bonadiman",
+      "dateModified": "2026-07-16",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://francescobonadiman.com/#person",
+        "name": "Francesco Bonadiman",
+        "url": "https://francescobonadiman.com/",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://francescobonadiman.com/img/Franz.jpg",
+          "width": 1893,
+          "height": 1893
+        },
+        "description": "Francesco Bonadiman works where technology, sales and people meet, helping products, businesses and communities scale.",
+        "jobTitle": "Business Development Manager",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "SpazioDati",
+          "url": "https://spaziodati.eu/"
+        },
+        "memberOf": {
+          "@type": "Organization",
+          "name": "Speck&Tech APS",
+          "url": "https://speckand.tech/"
+        },
+        "sameAs": [
+          "https://linkedin.com/in/francescobonadiman/",
+          "https://t.me/franzbona"
+        ],
+        "knowsAbout": [
+          "Enterprise sales",
+          "SaaS",
+          "Data products",
+          "Product development",
+          "Community building",
+          "Human-computer interaction"
+        ]
+      }
+    }
+  </script>
 
   <style>
     :root {
@@ -47,8 +108,8 @@
       color: var(--text);
       background: var(--background);
       font-family:
-        Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
-        Helvetica, Arial, sans-serif;
+      Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      Helvetica, Arial, sans-serif;
       font-size: 18px;
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
@@ -345,11 +406,23 @@
       align-items: center;
     }
 
-    .personal-photo {
+    figure.personal-photo {
       width: min(100%, 340px);
+      margin: 0;
       height: auto;
       justify-self: end;
-      background: var(--background);
+      background: transparent;
+    }
+
+    .personal-photo img {
+      width: 100%;
+      height: auto;
+    }
+
+    .personal-photo figcaption {
+      margin-top: 0.65rem;
+      color: var(--muted);
+      font-size: 0.72rem;
     }
 
     .contact {
@@ -493,20 +566,22 @@
 
         <div class="hero-links">
           <a href="#work">What I’ve built</a>
-          <a href="https://linkedin.com/in/francescobonadiman/" target="_blank" rel="noreferrer">
+          <a href="https://linkedin.com/in/francescobonadiman/" target="_blank" rel="noopener noreferrer">
             LinkedIn ↗
           </a>
-          <a href="https://drive.google.com/file/d/1IOjZUPIEWoltIJlYdM502pD9mt_HbUtI/view?usp=sharing" target="_blank" rel="noreferrer">CV ↗</a>
+          <a href="https://drive.google.com/file/d/1IOjZUPIEWoltIJlYdM502pD9mt_HbUtI/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV ↗</a>
         </div>
       </div>
 
       <div class="portrait-wrap">
         <img
-          class="portrait"
-          src="img/Franz.jpg"
-          alt="Francesco Bonadiman"
-          width="900"
-          height="900"
+        class="portrait"
+        src="img/Franz.jpg"
+        alt="Francesco Bonadiman"
+        width="900"
+        height="900"
+        fetchpriority="high"
+        decoding="async"
         >
       </div>
     </section>
@@ -571,11 +646,12 @@
 
           <figure class="work-photo">
             <img
-              src="img/speck-event.jpg"
-              alt="Francesco Bonadiman speaking to a full audience at Wired Next Fest Trentino"
-              width="1586"
-              height="890"
-              loading="lazy"
+            src="img/Event.jpg"
+            alt="Francesco Bonadiman speaking to a full audience at Wired Next Fest Trentino"
+            width="1586"
+            height="890"
+            loading="lazy"
+            decoding="async"
             >
             <figcaption><a href="https://speckand.tech/2025/10/watts-next">Speck&Tech 78 "Watt's next?"</a> · Photo: <a href="https://www.instagram.com/edomenegaz/">edomenegaz</a></figcaption>
           </figure>
@@ -609,14 +685,17 @@
         </div>
 
         <div>
-          <img
-            class="personal-photo"
+          <figure class="personal-photo">
+            <img
             src="img/Running.jpg"
             alt="Trail running in Trentino"
             width="860"
             height="1147"
             loading="lazy"
-          >
+            decoding="async"
+            >
+            <figcaption>Tre Cime del Bondone · Photo: SuperNava</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -633,10 +712,10 @@
 
           <div class="contact-links">
             <a href="mailto:bonadimanfrancesco@gmail.com">Email ↗</a>
-            <a href="https://linkedin.com/in/francescobonadiman/" target="_blank" rel="noreferrer">
+            <a href="https://linkedin.com/in/francescobonadiman/" target="_blank" rel="noopener noreferrer">
               LinkedIn ↗
             </a>
-            <a href="https://t.me/franzbona" target="_blank" rel="noreferrer">
+            <a href="https://t.me/franzbona" target="_blank" rel="noopener noreferrer">
               Telegram ↗
             </a>
           </div>

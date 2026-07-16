@@ -1,265 +1,700 @@
-<!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!-->
-<html class="no-js">
-<!--<![endif]-->
-
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="robots" content="all,follow">
-  <meta name="googlebot" content="index,follow,snippet,archive">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Francesco Bonadiman</title>
+  <title>Francesco Bonadiman — Business, product and technology</title>
+  <meta
+    name="description"
+    content="Francesco Bonadiman works across product, enterprise business development and technology. He is also the co-founder and president of Speck&Tech."
+  >
+  <meta name="author" content="Francesco Bonadiman">
+  <meta name="theme-color" content="#fff7f7">
 
-  <meta name="keywords" content="">
+  <meta property="og:title" content="Francesco Bonadiman">
+  <meta
+    property="og:description"
+    content="I help useful technology find its market, grow and keep working as things get more complex."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://francescobonadiman.com/">
+  <meta property="og:image" content="https://francescobonadiman.com/img/social-preview.jpg">
 
-  <link href='https://fonts.googleapis.com/css?family=Roboto+Slab:400,700,100%7CRoboto:400,700,300,100' rel='stylesheet' type='text/css'>
+  <link rel="canonical" href="https://francescobonadiman.com/">
+  <link rel="icon" href="favicon.ico">
 
+  <style>
+    :root {
+      --background: #fff7f7;
+      --surface: #fff2cf;
+      --text: #211d20;
+      --muted: #6c6268;
+      --line: #e4cfd3;
+      --accent: #a92f3c;
+      --highlight: #d6a514;
+      --max-width: 1120px;
+      --content-width: 760px;
+    }
 
-  <!-- Bootstrap and Font Awesome css -->
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
-  <link href="css/bootstrap.min.css" rel="stylesheet">
+    * {
+      box-sizing: border-box;
+    }
 
-  <!-- Theme stylesheet -->
-  <link href="css/style.red.css" rel="stylesheet" id="theme-stylesheet">
+    html {
+      scroll-behavior: smooth;
+    }
 
-  <!-- owl carousel css -->
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--background);
+      font-family:
+        Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
 
-  <link href="css/owl.carousel.css" rel="stylesheet">
-  <link href="css/owl.theme.css" rel="stylesheet">
+    a {
+      color: inherit;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
 
-  <!-- CSS Animations -->
-  <link href="css/animate.css" rel="stylesheet">
+    a:hover {
+      color: var(--accent);
+    }
 
-  <!-- Favicon -->
-  <link rel="shortcut icon" href="favicon.ico">
+    img {
+      display: block;
+      width: 100%;
+    }
 
-  <!-- Mordernizr -->
-  <script src="js/modernizr-2.6.2.min.js"></script>
+    .skip-link {
+      position: fixed;
+      top: 1rem;
+      left: 1rem;
+      z-index: 10;
+      padding: 0.65rem 0.9rem;
+      color: var(--background);
+      background: var(--text);
+      transform: translateY(-180%);
+    }
 
-  <!-- Responsivity for older IE -->
-  <!--[if lt IE 9]>
-  <script src="js/respond.min.js"></script>
-<![endif]-->
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .shell {
+      width: min(calc(100% - 40px), var(--max-width));
+      margin-inline: auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 88px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .wordmark {
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.4rem;
+      font-size: 0.85rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    main {
+      overflow: hidden;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+      gap: clamp(3rem, 5vw, 5rem);
+      align-items: center;
+      min-height: calc(100svh - 88px);
+      padding: clamp(5rem, 11vw, 9rem) 0 clamp(4rem, 8vw, 7rem);
+    }
+
+    .eyebrow,
+    .section-label {
+      margin: 0 0 1rem;
+      color: var(--accent);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 880px;
+      margin: 0;
+      font-size: clamp(3.4rem, 9vw, 7.4rem);
+      font-weight: 650;
+      letter-spacing: -0.07em;
+      line-height: 0.92;
+    }
+
+    .hero-copy {
+      max-width: 720px;
+      margin: 2rem 0 0;
+      color: var(--muted);
+      font-size: clamp(1.18rem, 2vw, 1.5rem);
+      line-height: 1.45;
+    }
+
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.4rem;
+      margin-top: 2.25rem;
+      font-size: 0.92rem;
+      font-weight: 650;
+    }
+
+    .portrait-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .portrait {
+      width: min(100%, 340px);
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: 52% 50%;
+      background: var(--surface);
+    }
+
+    section {
+      padding: clamp(5rem, 10vw, 9rem) 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-grid {
+      display: grid;
+      grid-template-columns: minmax(160px, 0.42fr) minmax(0, 1.58fr);
+      gap: clamp(2rem, 7vw, 7rem);
+    }
+
+    h2 {
+      max-width: 850px;
+      margin: 0;
+      font-size: clamp(2.2rem, 5vw, 4.5rem);
+      font-weight: 620;
+      letter-spacing: -0.055em;
+      line-height: 1.02;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      line-height: 1.3;
+    }
+
+    .lead {
+      max-width: var(--content-width);
+      margin: 2rem 0 0;
+      color: var(--muted);
+      font-size: clamp(1.08rem, 1.5vw, 1.28rem);
+    }
+
+    .about-points {
+      max-width: var(--content-width);
+      margin: 3rem 0 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .about-points li {
+      display: grid;
+      grid-template-columns: minmax(150px, 0.42fr) minmax(0, 1fr);
+      gap: 2rem;
+      padding: 1.35rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .about-points strong {
+      color: var(--accent);
+      font-size: 0.86rem;
+    }
+
+    .about-points span {
+      color: var(--muted);
+    }
+
+    .work-list {
+      margin-top: 3.5rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .work-item {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr);
+      gap: 2rem;
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .work-meta {
+      color: var(--muted);
+      font-size: 0.83rem;
+      line-height: 1.5;
+    }
+
+    .work-item h3 {
+      font-size: clamp(1.35rem, 2vw, 1.75rem);
+      letter-spacing: -0.025em;
+    }
+
+    .work-item p {
+      max-width: 700px;
+      margin: 0.8rem 0 0;
+      color: var(--muted);
+    }
+
+    .work-details {
+      max-width: 700px;
+      margin: 1.25rem 0 0;
+      padding: 0;
+      list-style: none;
+      color: var(--muted);
+    }
+
+    .work-details li {
+      position: relative;
+      padding: 0.45rem 0 0.45rem 1.25rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .work-details li::before {
+      position: absolute;
+      top: 0.45rem;
+      left: 0;
+      color: var(--accent);
+      content: "•";
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      margin-top: 4rem;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .metric {
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+      background: transparent;
+    }
+
+    .metric + .metric {
+      border-left: 1px solid var(--line);
+    }
+
+    .metric strong {
+      display: block;
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      font-weight: 600;
+      letter-spacing: -0.055em;
+      line-height: 1;
+    }
+
+    .metric span {
+      display: block;
+      max-width: 190px;
+      margin-top: 0.8rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.4;
+    }
+
+    .about-background {
+      max-width: var(--content-width);
+      margin-top: 3rem;
+    }
+
+    .about-background p {
+      margin: 0 0 1.35rem;
+    }
+
+    .about-background p:last-child {
+      margin-bottom: 0;
+    }
+
+    #about,
+    .personal {
+      background: var(--surface);
+    }
+
+    .personal-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+      gap: clamp(3rem, 7vw, 7rem);
+      align-items: center;
+    }
+
+    .personal-photo {
+      width: min(100%, 340px);
+      height: auto;
+      justify-self: end;
+      background: var(--background);
+    }
+
+    .contact {
+      padding-bottom: 3rem;
+    }
+
+    .contact h2 {
+      max-width: 900px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem 1.75rem;
+      margin-top: 2.5rem;
+      font-size: 1rem;
+      font-weight: 650;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 2rem;
+      padding: 2rem 0 3rem;
+      color: var(--muted);
+      font-size: 0.74rem;
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 780px) {
+      body {
+        font-size: 17px;
+      }
+
+      header {
+        min-height: 72px;
+      }
+
+      nav {
+        gap: 0.8rem;
+        font-size: 0.78rem;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .portrait-wrap {
+        max-width: 100%;
+      }
+
+      .portrait {
+        aspect-ratio: 4 / 5;
+      }
+
+      .section-grid,
+      .personal-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait,
+      .personal-photo {
+        width: min(100%, 360px);
+        justify-self: start;
+      }
+
+      .section-label {
+        margin-bottom: 0;
+      }
+
+      .about-points li {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+      }
+
+      .work-item {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+      }
+
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      .metric + .metric {
+        border-top: 1px solid var(--line);
+        border-left: 0;
+      }
+
+      footer {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .wordmark {
+        display: none;
+      }
+
+      header {
+        justify-content: flex-start;
+      }
+
+      nav {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
 </head>
 
-<body data-spy="scroll" data-target="#navigation" data-offset="120">
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- *** NAVBAR ***
-    _________________________________________________________ -->
+  <header class="shell">
+    <a class="wordmark" href="#top" aria-label="Francesco Bonadiman, home">
+      Francesco Bonadiman
+    </a>
 
-    <div class="navbar navbar-default navbar-fixed-top" role="navigation" id="navbar">
-      <div class="container">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand scrollTo" href="#intro">FranzBona</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#outdoor">Outdoor</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero shell" id="top">
+      <div>
+        <p class="eyebrow">Business · Product · Technology</p>
+
+        <h1>I help good things grow.</h1>
+
+        <p class="hero-copy">
+          I work where technology, products and enterprise customers meet.
+          Most of my job is turning complex requirements into something people can
+          easily understand, buy, adopt and keep using as it scales.
+        </p>
+
+        <div class="hero-links">
+          <a href="#work">What I do</a>
+          <a href="https://linkedin.com/in/francescobonadiman/" target="_blank" rel="noreferrer">
+            LinkedIn ↗
+          </a>
+          <a href="https://drive.google.com/file/d/1IOjZUPIEWoltIJlYdM502pD9mt_HbUtI/view?usp=sharing" target="_blank" rel="noreferrer">CV ↗</a>
         </div>
+      </div>
 
-        <div class="navbar-collapse collapse" id="navigation">
+      <div class="portrait-wrap">
+        <img
+          class="portrait"
+          src="img/Franz.jpg"
+          alt="Francesco Bonadiman"
+          width="900"
+          height="900"
+        >
+      </div>
+    </section>
 
-          <ul class="nav navbar-nav navbar-right">
-            <li class="active"><a href="#intro">Intro</a>
+    <section id="about">
+      <div class="shell section-grid">
+        <p class="section-label">About</p>
+
+        <div>
+          <h2>Tech by nature, business at heart, with a bias for getting things done.</h2>
+
+          <p class="lead">
+            My background spans computer science, human-computer interaction,
+            product development and business. This mix helps me move between
+            engineers, customers and decision-makers without losing the thread.
+          </p>
+
+          <ul class="about-points">
+            <li>
+              <strong>Translate</strong>
+              <span>Make technical products clear, useful and actionable.</span>
             </li>
-            <li><a href="#about">About</a>
+            <li>
+              <strong>Align</strong>
+              <span>Connect product, engineering, sales and the people who use what we build.</span>
             </li>
-            <li><a href="#contact">Contact</a>
+            <li>
+              <strong>Deliver</strong>
+              <span>Keep strategy grounded in customers, constraints and long-term adoption.</span>
             </li>
           </ul>
+
+          <div class="about-background">
+            <p>
+              I studied computer science before completing a double master's
+              degree focused on human-computer interaction, design, innovation
+              and entrepreneurship in Paris and Berlin.
+            </p>
+
+            <p>
+              I started closer to software and user experience, then moved
+              gradually toward product and business. I also served as president
+              of the EIT Digital Alumni, a European network of technology
+              professionals.
+            </p>
+          </div>
         </div>
-        <!--/.nav-collapse -->
-
       </div>
-    </div>
-    <!-- /#navbar -->
+    </section>
 
-    <!-- *** NAVBAR END *** -->
+    <section id="work">
+      <div class="shell section-grid">
+        <p class="section-label">Selected work</p>
 
+        <div>
+          <h2>Two long-running projects, both built around useful technology and people.</h2>
 
-    <div id="all">
-
-
-    <!-- *** INTRO IMAGE ***
-      _________________________________________________________ -->
-      <div id="intro" class="clearfix">
-        <div class="item">
-          <div class="container">
-            <div class="row">
-              <div class="carousel-caption">
-                <h1 data-animate="fadeInDown">Hi, I'm Franz!</h1>
-                <h2 data-animate="slideInUp" >I'm an <strong>ICT professional</strong> and <strong>tech enthusiast</strong>.</h2>
-                <p class="lead">
-                    <a data-animate="slideInUp" href="#contact" class="btn btn-red btn-lg">Contact me</a>
-                  </p>
+          <div class="work-list">
+            <article class="work-item">
+              <div class="work-meta">SpazioDati / Cerved / ION<br>2018–today</div>
+              <div>
+                <h3>Scaling Atoka from product to enterprise adoption</h3>
+                <p>
+                  At Atoka, I have worked across product development, business
+                  development, pre-sales and customer growth. I have helped
+                  large organisations turn company information, APIs and
+                  machine-learning models into working products and processes,
+                  from the first conversation through multi-year agreements,
+                  onboarding and long-term adoption.
+                </p>
+                <ul class="work-details">
+                  <li>Contributed to a 10× increase in annual revenue, to more than €20M.</li>
+                  <li>Manage a portfolio of 100+ enterprise clients, with churn consistently below 10%.</li>
+                  <li>Responsible for Large (€50–250M revenue) and Top Enterprise (&gt;€250M) customer segments.</li>
+                  <li>Lead the full commercial cycle and coordinate Product, Engineering and Customer Support around delivery.</li>
+                </ul>
               </div>
-            </div>
-          </div>
-        </div>
-      </div>
+            </article>
 
-      <!-- *** INTRO IMAGE END *** -->
-
-    <!-- *** ABOUT ***
-      _________________________________________________________ -->
-      <div class="section" id="about">
-        <div class="container">
-          <div class="row">
-
-            <div class="col-sm-12">
-              <h2 class="title" data-animate="fadeInDown">About me</h2>
-            </div>
-
-            <div class="col-sm-12">
-
-              <div class="row">
-
-                <div class="col-sm-8 text-justify" data-animate="fadeInUp">
-
-                  <p class="lead">I'm a versatile ICT professional working as Product Development Manager for <a href="https://spaziodati.eu">SpazioDati</a> in Trento, building and enhancing <a href="https://atoka.io">Atoka</a>, a company information and B2B sales intelligence service. I work in synergy with developers and data scientists and <a href="https://cerved.com">Cerved Group</a> sales representatives, in order to engage, design, and coordinate the delivery of complex projects for the <strong>largest Italian and international companies</strong>, and guide the business development of the product on the market.
-
-                  <p class="lead">I'm also the <strong>President</strong> of <a href="https://speckand.tech/">Speck&amp;Tech</a>, a community I co-founded in Trento back in 2016, and former President of the <a href="https://alumni.eitdigital.eu">EIT Digital Alumni</a>, a pan-European network of tech professionals. I have a solid <strong>tech and UX background</strong>, having completed a double Master's Degree in HCI, studying both in Paris and Berlin, and a Bachelor's in Computer Science.</p>
-
-                  <p class="lead">I spend a great amount of my free time <strong>running, hiking and biking</strong> around the beautiful mountains of Trentino and beyond. Always open to meet people and discuss possible <strong>collaborations and synergies</strong>: please send me a custom message, and let's connect!</p>
-
-                  </div>
-
-                  <div class="col-sm-4" data-animate="fadeInUp">
-                    <img src="img/me_google.jpg" class="image img-circle img-responsive" alt="This is me - franzbona">
-                  </div>
-
-                </div>
-                <br>
-                <br>
-                <div class="columns download">
-                  <p class="lead">
-                    <a href="//linkedin.com/in/francescobonadiman/" class="btn btn-primary btn-lg">Take a look at my CV</a>
-                  </p>
-                </div>
-
+            <article class="work-item">
+              <div class="work-meta">Speck&amp;Tech<br>2016–today</div>
+              <div>
+                <h3>Building a local tech community from scratch</h3>
+                <p>
+                  I co-founded and now lead Speck&amp;Tech, a volunteer-run
+                  community in Trentino. We organise free events, hikes,
+                  workshops and digital-literacy activities that bring together
+                  developers, researchers, companies and curious people.
+                </p>
               </div>
+            </article>
+          </div>
 
+          <div class="metrics" aria-label="Selected figures">
+            <div class="metric">
+              <strong>€3M+</strong>
+              <span>enterprise recurring-revenue portfolio managed</span>
+            </div>
+            <div class="metric">
+              <strong>100+</strong>
+              <span>enterprise clients currently managed</span>
+            </div>
+            <div class="metric">
+              <strong>100+</strong>
+              <span>Speck&amp;Tech events organised since 2016</span>
             </div>
           </div>
         </div>
-        <!-- /#about -->
-
-        <!-- *** ABOUT END *** -->
-
-    <!-- *** CONTACT ***
-      _________________________________________________________ -->
-
-      <div class="section text-gradient" id="contact">
-        <div class="container">
-         <div class="col-md-12">
-
-          <h2 class="title" data-animate="fadeInDown">Contact me</h2>
-
-          <div class="row">
-            <p class="lead" data-animate="fadeInUp"> I will be happy to hear from you! You can <strong>always</strong>:</p>
-          </div>
-          <br>
-          <p class="mail" data-animate="fadeInUp">
-            <span class="fa fa-envelope fa-fw"></span>
-            <span><a href="mailto:bonadimanfrancesco@gmail.com">drop me an email</a></span>
-          </p>
-          <br>
-          <p class="mail" data-animate="fadeInUp">
-            <span class="fa fa-paper-plane fa-fw"></span>
-            <span><a href="https://t.me/franzbona">telegram me</a></span>
-          </p>
-          <br>
-          <p class="mail" data-animate="fadeInUp">
-            <span class="fa fa-phone fa-fw"></span>
-            <span><a href="tel:+393401548292">call me: +39 340 154 8292</a></span>
-          </p>
-         <br>
-         <p class="mail" data-animate="fadeInUp">
-          <span class="fa fa-home fa-fw"></span>
-          <span> find me near <a href="https://goo.gl/maps/8JSZ9k4BDG22">Trento, Italy</a></span>
-      </p>
-    </div>
-    <!-- /.12 -->
-  </div>
-  <!-- /.container -->
-</div>
-<!-- /.section -->
-
-<!-- *** CONTACT END *** -->
-
-  <!-- *** FOOTER ***
-    _________________________________________________________ -->
-
-    <div class="section" id="footer">
-      <div class="container">
-       <div class="row">
-
-        <div class="col-sm-6">
-
-          <p class="social">
-            <a href="https://www.linkedin.com/in/francescobonadiman" class="external linkedin" data-animate-hover="shake" data-animate="fadeInUp"><i class="fa fa-linkedin"></i></a>
-            <a href="https://github.com/franzbona" class="external github" data-animate-hover="shake" data-animate="fadeInUp"><i class="fa fa-github"></i></a>
-            <a href="https://tinyurl.com/speck-and-techno" class="external spotify" data-animate-hover="shake" data-animate="fadeInUp"><i class="fa fa-spotify"></i></a>
-            <a href="https://last.fm/user/franzbona" class="external lastfm" data-animate-hover="shake" data-animate="fadeInUp"><i class="fa fa-lastfm"></i></a>
-          </p>
-        </div>
-        <!-- /.6 -->
-
-        <div class="col-sm-6" data-animate="fadeInUp">
-          <p>&copy; 2025 franzbona</p>
-        </div>
-
-        <div class="col-sm-12">
-          <p class="template-bootstrapious">Template by <a href="https://www.bootstrapious.com">Bootstrapious</a> and edited by <a href="https://francescobonadiman.com/">me</a>.
-          </p>
-        </div>
-
       </div>
+    </section>
 
-    </div>
-    <!-- /.container -->
-  </div>
-  <!-- /.section -->
+    <section class="personal" id="outdoor">
+      <div class="shell personal-grid">
+        <div>
+          <p class="section-label">Away from work</p>
+          <h2>Usually somewhere outdoor.</h2>
+          <p class="lead">
+            I live in Trento with my family. I spend a fair amount of time
+            running, cycling and hiking in the mountains, and an unreasonable
+            amount of time organising things with other people.
+          </p>
+        </div>
 
-  <!-- *** FOOTER END *** -->
+        <div>
+          <img
+            class="personal-photo"
+            src="img/Running.jpg"
+            alt="Trail running in Trentino"
+            width="860"
+            height="1147"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
 
+    <section class="contact" id="contact">
+      <div class="shell section-grid">
+        <p class="section-label">Contact</p>
 
+        <div>
+          <h2>Good conversations are always welcome.</h2>
+          <p class="lead">
+            Especially around useful technology, ambitious products, enterprise
+            problems, community projects or a good walk in the mountains.
+          </p>
 
-</div>
-<!-- /#all -->
+          <div class="contact-links">
+            <a href="mailto:bonadimanfrancesco@gmail.com">Email ↗</a>
+            <a href="https://linkedin.com/in/francescobonadiman/" target="_blank">
+              LinkedIn ↗
+            </a>
+            <a href="https://t.me/franzbona" target="_blank" rel="noreferrer">
+              Telegram ↗
+            </a>
+            <a href="https://speckand.tech/" target="_blank" rel="noreferrer">
+              Speck&amp;Tech ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<!-- #### JAVASCRIPT FILES ### -->
+  <footer class="shell">
+    <span>© <span id="year">2026</span> Francesco Bonadiman</span>
+  </footer>
 
-<!-- js base -->
-<script src="js/jquery-1.11.0.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
-
-<!-- for demo purpose -->
-<script src="js/jquery.cookie.js"></script>
-
-<!-- waypoints for scroll spy -->
-<script src="js/waypoints.min.js"></script>
-
-<!-- masonry layout -->
-<script src="js/masonry.pkgd.min.js"></script>
-
-<!-- owl carousel -->
-<script src="js/owl.carousel.min.js"></script>
-
-
-<!-- jQuery scroll to -->
-<script src="js/jquery.scrollTo.min.js"></script>
-
-<!-- main js file -->
-
-<script src="js/front.js"></script>
-
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
-
 </html>
